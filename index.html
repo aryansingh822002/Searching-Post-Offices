@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Office Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Landing Page -->
+    <div class="container" id="landingPage">
+        <div class="left">
+            <h1>Post Office Application.</h1>
+            <p>This Application Allows you to extract information about the nearest Post Offices, based on your
+                location.</p>
+            <div class="logo-cont">
+                <img src="img/logo.png" alt="Illustration">
+            </div>
+        </div>
+        <div class="right">
+            <div class="ip-address" id="ipAddress">Fetching your IP...</div>
+            <button class="btn" onclick="getUserInfo()">Get Started</button>
+        </div>
+    </div>
+
+    <!-- Info Section After Click -->
+    <!-- Info Section After Click -->
+<div id="infoSection">
+  
+  <!-- Top Section (30vh) -->
+  <div class="top-info">
+    <div class="ip-row">
+      <p><b>IP Address:</b> <span id="ip"></span></p>
+    </div>
+    <div class="row details-row">
+      <div class="detail-box">
+        <p><b>Lat:</b> <span id="lat"></span></p>
+        <p><b>Long:</b> <span id="lon"></span></p>
+      </div>
+      <div class="detail-box">
+        <p><b>City:</b> <span id="city"></span></p>
+        <p><b>Region:</b> <span id="region"></span></p>
+      </div>
+      <div class="detail-box">
+        <p><b>Organisation:</b> <span id="org"></span></p>
+        <p><b>Hostname:</b> <span id="hostname"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map Section -->
+  <div class="map-section">
+    <div class="map-heading">
+        <h2>Your Current Location</h2>
+    </div>
+    <div id="map"></div>
+  </div>
+
+  <!-- More Info -->
+  <div class="more-info">
+    <h2>More Information About You</h2>
+    <p><b>Time Zone:</b> <span id="timezone"></span></p>
+    <p><b>Date And Time:</b> <span id="datetime"></span></p>
+    <p><b>Pincode:</b> <span id="pincode"></span></p>
+    <p><b>Message:</b> Number of pincode(s) found</p>
+  </div>
+
+  <!-- Post Offices -->
+  <div class="post-offices">
+    <h2>Post Offices Near You</h2>
+    <div class="search-wrapper">
+      <input type="text" id="searchBox" placeholder="Search by Name" onkeyup="filterPostOffices()">
+    </div>
+    <div id="postOfficesList" class="post-office-grid"></div>
+  </div>
+
+</div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
